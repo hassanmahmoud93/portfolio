@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hassan Mahmoud — Excel systems, dashboards and presentations</title>
+<meta name="description" content="Hassan Mahmoud builds Excel systems, sales dashboards, presentations and company documents for businesses. First version in 24–48 hours, two free revisions.">
+<meta property="og:title" content="Hassan Mahmoud — Excel systems, dashboards and presentations">
+<meta property="og:description" content="Excel systems, sales dashboards, presentations and company documents. First version in 24–48 hours, two free revisions.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1D33'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='30' font-weight='bold' fill='%23E8792B' text-anchor='middle'%3EHM%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#0F1D33; --ink-2:#1B2B45; --muted:#5B6675; --line:#E3E8EF;
+    --accent:#E8792B; --soft:#F5F7FA; --max:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:#fff; color:var(--ink);
+    font-family:"Inter","Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+    font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 24px}
+  header{border-bottom:1px solid var(--line)}
+  .top{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:18px 0; flex-wrap:wrap}
+  .who{display:flex; align-items:center; gap:12px}
+  .mono{width:42px;height:42px;border-radius:11px;background:var(--ink);color:var(--accent);
+    display:grid;place-items:center;font-weight:800;font-size:15px;letter-spacing:.5px}
+  .who b{display:block;font-size:16px;line-height:1.2}
+  .who span{display:block;font-size:13px;color:var(--muted)}
+  .top-links{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;
+    padding:11px 18px;border-radius:9px;border:1px solid var(--ink);background:var(--ink);color:#fff;
+    transition:transform .12s ease, opacity .12s ease;
+  }
+  .btn:hover{opacity:.9;transform:translateY(-1px)}
+  .btn.ghost{background:#fff;color:var(--ink)}
+  .btn.accent{background:var(--accent);border-color:var(--accent)}
+
+  .hero{padding:64px 0 40px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-size:12px;letter-spacing:2.4px;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 18px}
+  h1{font-size:clamp(30px,4.4vw,52px);line-height:1.08;letter-spacing:-1.4px;margin:0 0 20px;max-width:19ch}
+  .lead{font-size:clamp(16px,1.6vw,19px);color:var(--muted);max-width:62ch;margin:0 0 26px}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+  .facts{display:flex;gap:34px;flex-wrap:wrap;padding-top:22px;border-top:1px solid var(--line)}
+  .fact b{display:block;font-size:20px;letter-spacing:-.4px}
+  .fact span{font-size:13.5px;color:var(--muted)}
+  .ar{direction:rtl;font-family:"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif;font-size:16px;color:var(--muted);margin:26px 0 0;max-width:70ch}
+
+  section{padding:60px 0}
+  h2{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.7px;margin:0 0 8px}
+  .sub{color:var(--muted);margin:0 0 34px;max-width:66ch}
+
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+  .shot{aspect-ratio:3/2;background:var(--soft);display:block;width:100%;object-fit:cover}
+  .card-body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .card h3{font-size:17.5px;margin:0;letter-spacing:-.3px}
+  .card p{margin:0;font-size:14.6px;color:#3A4554}
+  .card .label{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent);font-weight:700}
+  .tools{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font-size:12.6px;color:var(--muted);letter-spacing:.2px}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .step{border-left:3px solid var(--accent);padding:4px 0 4px 18px}
+  .step b{display:block;font-size:16px;margin-bottom:4px}
+  .step span{font-size:14.5px;color:var(--muted)}
+
+  .band{background:var(--ink);color:#fff}
+  .band h2{color:#fff}
+  .band .sub{color:#A9B6C9}
+  .contact-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .band .btn{background:var(--accent);border-color:var(--accent);color:#fff}
+  .band .btn.ghost{background:transparent;border-color:#3A4C69;color:#fff}
+
+  footer{padding:26px 0 40px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  @media (max-width:900px){
+    .grid{grid-template-columns:repeat(2,1fr);gap:20px}
+    .steps{grid-template-columns:1fr}
+  }
+  @media (max-width:620px){
+    body{font-size:16px}
+    .hero{padding:40px 0 30px}
+    .grid{grid-template-columns:1fr}
+    .top-links .btn{padding:10px 14px;font-size:14px}
+    .facts{gap:22px}
+    h1{max-width:100%}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap top">
+    <div class="who">
+      <div class="mono">HM</div>
+      <div>
+        <b>Hassan Mahmoud</b>
+        <span>Excel systems · dashboards · presentations</span>
+      </div>
+    </div>
+    <div class="top-links">
+      <a class="btn ghost" href="mailto:aboalih858@gmail.com">Email</a>
+      <a class="btn accent" href="https://wa.me/201004449616" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <p class="eyebrow">Available for new projects</p>
+    <h1>Excel systems, dashboards and presentations for businesses</h1>
+    <p class="lead">I build the files a business runs on: a sales dashboard that updates from one sheet, an inventory and invoicing system, a presentation that carries a pitch, a company profile a procurement team can file. Clear structure, real numbers, nothing decorative that gets in the way.</p>
+    <div class="hero-cta">
+      <a class="btn accent" href="mailto:aboalih858@gmail.com?subject=Project%20brief">Start a project</a>
+      <a class="btn ghost" href="#work">See the work</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>24–48h</b><span>first version</span></div>
+      <div class="fact"><b>2 free</b><span>revisions</span></div>
+      <div class="fact"><b>Excel · PowerPoint · web</b><span>delivered in your format</span></div>
+    </div>
+    <p class="ar" dir="rtl">شغل إكسل وداشبوردات وعروض تقديمية للشركات. أول نسخة في ٢٤–٤٨ ساعة ومراجعتين مجانًا.</p>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <p class="sub">Six samples of the kind of work I do. Systems and documents are my own; figures in the samples are demo data.</p>
+      <div class="grid">
+
+        <article class="card">
+          <img class="shot" src="assets/erp.jpg" alt="Module overview of a company ERP web app" loading="lazy">
+          <div class="card-body">
+            <span class="label">Web system</span>
+            <h3>Company ERP — sales, stock and quotations</h3>
+            <p>Quotes, delivery notes and stock lived in separate sheets and chats. One web app now runs the chain: a quote becomes an invoice, a delivery note deducts stock, and every document is approved and logged.</p>
+            <div class="tools">HTML/JS app · Supabase database · Cloudflare Pages</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="shot" src="assets/dashboard.jpg" alt="Excel sales dashboard with KPI tiles and charts" loading="lazy">
+          <div class="card-body">
+            <span class="label">Excel dashboard</span>
+            <h3>Sales dashboard with monthly targets</h3>
+            <p>Monthly reporting meant a day of copy-paste from three exports. One sheet now holds the KPI tiles, revenue against target and the category split, and refreshes from the sales file.</p>
+            <div class="tools">Excel · formulas · charts · conditional formatting</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="shot" src="assets/deck.jpg" alt="Slide from a company presentation" loading="lazy">
+          <div class="card-body">
+            <span class="label">Presentation</span>
+            <h3>Company deck — 9 slides, one idea per slide</h3>
+            <p>The pitch had the content but no structure, and every slide was a wall of text. The deck now runs problem, solution, services, process and numbers on a fixed grid, with charts instead of tables.</p>
+            <div class="tools">PowerPoint · custom layout · typography</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="shot" src="assets/profile.jpg" alt="Two pages of a bilingual company profile" loading="lazy">
+          <div class="card-body">
+            <span class="label">Company document</span>
+            <h3>Company profile — bilingual, print-ready</h3>
+            <p>Procurement teams kept asking for the same introduction. The profile answers it in two A4 pages: what the company supplies, how an order runs, and who to call — Arabic and English.</p>
+            <div class="tools">HTML/CSS layout · print-ready PDF</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="shot" src="assets/landing.jpg" alt="Landing page hero for a supplies company" loading="lazy">
+          <div class="card-body">
+            <span class="label">Landing page</span>
+            <h3>One-page site for a B2B supplier</h3>
+            <p>Visitors had to call to find out what the company actually supplies. The page answers it above the fold, lists the categories, and puts one contact button on every screen — in Arabic and English.</p>
+            <div class="tools">Responsive web design · AR/EN · SEO basics</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="shot" src="assets/cv.jpg" alt="One-page CV design" loading="lazy">
+          <div class="card-body">
+            <span class="label">CV design</span>
+            <h3>One-page CV that reads in 30 seconds</h3>
+            <p>A long career history that didn't fit or read well. Rebuilt on one page: the numbers first, roles in order, and a layout that survives an ATS scan and still looks deliberate when printed.</p>
+            <div class="tools">Layout · typography · ATS-friendly PDF</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--soft)">
+    <div class="wrap">
+      <h2>How we work</h2>
+      <p class="sub">Short brief, fast first version, and you only pay when the file is what you asked for.</p>
+      <div class="steps">
+        <div class="step"><b>1 · Brief</b><span>You send the goal, the data or the old file, and who will read it.</span></div>
+        <div class="step"><b>2 · First version in 24–48h</b><span>A working file, not a mockup. You see the structure and the numbers early.</span></div>
+        <div class="step"><b>3 · Two free revisions</b><span>We fix what doesn't land, then you get the final file in your format.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>Have a file that needs to work?</h2>
+      <p class="sub">Send a line about the project — the goal, the deadline, the format you need. You get a reply with a plan and a price.</p>
+      <div class="contact-row">
+        <a class="btn" href="mailto:aboalih858@gmail.com?subject=Project%20brief">aboalih858@gmail.com</a>
+        <a class="btn ghost" href="https://wa.me/201004449616" target="_blank" rel="noopener">WhatsApp +20 100 444 9616</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>Hassan Mahmoud · Cairo, Egypt</span>
+  <span>Samples are my own work; figures shown are demo data.</span>
+</footer>
+
+</body>
+</html>
