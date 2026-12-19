@@ -63,6 +63,12 @@
   .card .label{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent);font-weight:700}
   .tools{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font-size:12.6px;color:var(--muted);letter-spacing:.2px}
 
+  .svc{display:grid;grid-template-columns:repeat(2,1fr);gap:0 44px}
+  .svc > div{padding:18px 0 17px;border-bottom:1px solid var(--line)}
+  .svc b{display:block;font-size:16.5px;letter-spacing:-.2px;margin-bottom:3px}
+  .svc span{font-size:14.6px;color:var(--muted)}
+  .svc-note{margin:22px 0 0;font-size:14.6px;color:var(--muted)}
+
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
   .step{border-left:3px solid var(--accent);padding:4px 0 4px 18px}
   .step b{display:block;font-size:16px;margin-bottom:4px}
@@ -80,6 +86,7 @@
   @media (max-width:900px){
     .grid{grid-template-columns:repeat(2,1fr);gap:20px}
     .steps{grid-template-columns:1fr}
+    .svc{grid-template-columns:1fr;gap:0}
   }
   @media (max-width:620px){
     body{font-size:16px}
@@ -99,7 +106,7 @@
       <div class="mono">HM</div>
       <div>
         <b>Hassan Mahmoud</b>
-        <span>Excel systems · dashboards · presentations</span>
+        <span>Excel systems · dashboards · presentations · documents</span>
       </div>
     </div>
     <div class="top-links">
@@ -113,7 +120,7 @@
   <div class="wrap hero">
     <p class="eyebrow">Available for new projects</p>
     <h1>Excel systems, dashboards and presentations for businesses</h1>
-    <p class="lead">I build the files a business runs on: a sales dashboard that updates from one sheet, an inventory and invoicing system, a presentation that carries a pitch, a company profile a procurement team can file. Clear structure, real numbers, nothing decorative that gets in the way.</p>
+    <p class="lead">I build the files a business runs on: a sales dashboard that updates from one sheet, an inventory and invoicing system, a presentation that carries a pitch, a company profile a procurement team can file, a landing page, a set of social posts. Clear structure, real numbers, nothing decorative that gets in the way.</p>
     <div class="hero-cta">
       <a class="btn accent" href="mailto:aboalih858@gmail.com?subject=Project%20brief">Start a project</a>
       <a class="btn ghost" href="#work">See the work</a>
@@ -126,10 +133,31 @@
     <p class="ar" dir="rtl">شغل إكسل وداشبوردات وعروض تقديمية للشركات. أول نسخة في ٢٤–٤٨ ساعة ومراجعتين مجانًا.</p>
   </div>
 
+
+  <section id="services" style="border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <h2>What I can build for you</h2>
+      <p class="sub">Most of the work is a file that has to be clear, correct and ready to send. These are the ten things I do most often, in Arabic or English.</p>
+      <div class="svc">
+        <div><b>Excel systems &amp; automation</b><span>Inventory, invoicing, quotations and stock sheets that calculate themselves, with protection and clear input cells.</span></div>
+        <div><b>Sales &amp; KPI dashboards</b><span>One sheet or one screen that shows revenue, targets, top products and the month at a glance, refreshed from your data.</span></div>
+        <div><b>Presentations &amp; pitch decks</b><span>Company decks, service decks and proposals on a fixed grid, one idea per slide, charts instead of tables.</span></div>
+        <div><b>Company profiles &amp; brochures</b><span>Two-page profiles, service brochures and catalogues that a procurement team can file and forward.</span></div>
+        <div><b>Invoices, quotations &amp; document design</b><span>Letterheads, invoices, delivery notes and contracts laid out to match your brand and print cleanly.</span></div>
+        <div><b>CV &amp; LinkedIn design</b><span>One-page CVs that read in 30 seconds, plus a matching LinkedIn header and summary.</span></div>
+        <div><b>Social posts &amp; reels</b><span>Post sets and vertical reel frames on a fixed template, so a month of content looks like one brand.</span></div>
+        <div><b>Landing pages &amp; simple web systems</b><span>One-page sites and small internal tools: a catalogue, a form, a request flow, mobile-first and bilingual.</span></div>
+        <div><b>Data entry, cleaning &amp; PDF to Excel</b><span>Paper, scans and messy exports turned into one clean table: duplicates removed, columns fixed, totals checked.</span></div>
+        <div><b>Arabic &amp; English translation and formatting</b><span>Documents translated and rebuilt in the right direction, font and layout, not just pasted text.</span></div>
+      </div>
+      <p class="svc-note">Something not on the list? Send the file and the goal — if it is a sheet, a document or a page, I can probably build it.</p>
+    </div>
+  </section>
+
   <section id="work">
     <div class="wrap">
       <h2>Selected work</h2>
-      <p class="sub">Six samples of the kind of work I do. Systems and documents are my own; figures in the samples are demo data.</p>
+      <p class="sub">Nine samples of the kind of work I do. Everything here is my own work; figures in the samples are demo data.</p>
       <div class="grid">
 
         <article class="card">
@@ -192,6 +220,36 @@
           </div>
         </article>
 
+        <article class="card">
+          <img class="shot" src="assets/social.jpg" alt="Three square social media posts for a sample brand" loading="lazy">
+          <div class="card-body">
+            <span class="label">Social posts</span>
+            <h3>Post set — three posts, one template</h3>
+            <p>A business posting whenever there is time, in a different style every week. This set runs on one template: a claim, a list, a process, same colours and type, so a month of posts looks like one brand.</p>
+            <div class="tools">Layout system · copy · Arabic &amp; English versions</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="shot" src="assets/reels.jpg" alt="Three vertical reel frames for a sample brand" loading="lazy">
+          <div class="card-body">
+            <span class="label">Reels &amp; video</span>
+            <h3>Reel frames — three scenes, one story</h3>
+            <p>Short video needs text that reads on a phone at arm's length. Three vertical frames carry the hook, the proof and the call to action, with the safe margins and captions already in place.</p>
+            <div class="tools">Vertical 9:16 design · captions · animated in CapCut</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="shot" src="assets/invoice.jpg" alt="Quotation document design on A4" loading="lazy">
+          <div class="card-body">
+            <span class="label">Document design</span>
+            <h3>Quotation — a document clients trust</h3>
+            <p>A quotation typed in Word, with totals that didn't match and terms missing. The rebuild puts the shipment, the line items, the VAT and the payment terms on one A4 page, so nothing is agreed by phone.</p>
+            <div class="tools">HTML/CSS · print-ready PDF · Arabic &amp; English</div>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
@@ -222,7 +280,7 @@
 
 <footer class="wrap">
   <span>Hassan Mahmoud · Cairo, Egypt</span>
-  <span>Samples are my own work; figures shown are demo data.</span>
+  <span>Samples are my own work; figures and brand names shown are demo data.</span>
 </footer>
 
 </body>
